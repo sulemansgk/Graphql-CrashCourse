@@ -1,0 +1,26 @@
+{
+  "name": "apollo-setup",
+  "version": "1.0.0",
+  "description": "setting up apollo server",
+  "homepage": "https://github.com/sulemansgk/Graphql-CrashCourse#readme",
+  "bugs": {
+    "url": "https://github.com/sulemansgk/Graphql-CrashCourse/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sulemansgk/Graphql-CrashCourse.git"
+  },
+  "license": "ISC",
+  "author": "",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@apollo/server": "^5.4.0",
+    "graphql": "^16.13.0",
+    "graphql-tag": "^2.12.6"
+  }
+}
